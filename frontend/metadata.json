@@ -1,0 +1,5 @@
+{
+  "name": "Tarık'ın Ajandası",
+  "description": "A modern React-based time management and agenda application with local storage persistence.",
+  "requestFramePermissions": []
+}

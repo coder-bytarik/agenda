@@ -1,0 +1,12 @@
+# --- Node / React (Frontend garbage) ---
+node_modules/
+dist/
+.env
+.DS_Store
+
+# --- .NET / C# (Backend garbage) ---
+bin/
+obj/
+.vscode/
+*.user
+appsettings.Development.json
